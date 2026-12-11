@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "TextSpeech",
+  "packageName": "com.web2apk.textspeech9wzr",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "audio",
+    "file_manager"
+  ]
 }
